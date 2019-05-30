@@ -12,7 +12,7 @@ Run Python script with argument providing name of output csv file e.g.
 ## Test run:
 
 * Download and unzip 'liver_test.zip' test dataset.
-* Change directory to 'liver_test'.
+* Open terminal and change current directory to 'liver_test'.
 * Run script specyfing the output filename (csv format):
 
 `python /path/to/bimat_editing_sites.py results.csv`
