@@ -16,3 +16,5 @@ Run Python script with argument providing name of output csv file e.g.
 * Run script specyfing the output filename (csv format):
 
 `python /path/to/bimat_editing_sites.py results.csv`
+
+_*The script file should be located outside the 'liver_test' directory._
